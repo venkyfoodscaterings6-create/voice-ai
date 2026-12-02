@@ -1,0 +1,72 @@
+<resources>
+    <string name="app_name">Voice AI</string>
+    <string name="setup_screen_title">Voice AI Setup</string>
+
+    <string name="card_mic_diagnostics_title">Live Mic Diagnostics</string>
+    <string name="mic_level_label">Mic Level</string>
+    <string name="last_heard_label">Last Heard:</string>
+    <string name="last_heard_waiting">Speak to test silent VAD &amp; Whisper…</string>
+    <string name="mic_permission_needed_hint">Grant Microphone Access below to activate live mic</string>
+
+    <string name="accessibility_service_label">Voice AI Hands-Free Agent</string>
+    <string name="accessibility_service_description">Allows hands-free voice control of your device, floating status pill overlay, element numbers, and safe voice-confirmed actions.</string>
+
+    <string name="card_permissions_title">Permissions</string>
+    <string name="permission_accessibility_title">Accessibility Service</string>
+    <string name="permission_accessibility_desc">Overlay dark pill, gestures, and UI reading</string>
+    <string name="permission_microphone_title">Microphone Access</string>
+    <string name="permission_microphone_desc">Hands-free silent VAD voice control</string>
+
+    <string name="card_voice_autopause_title">Voice &amp; Auto-Pause</string>
+    <string name="field_wake_phrase">Wake Phrase</string>
+    <string name="toggle_auto_pause_calls">Auto-pause during calls</string>
+    <string name="toggle_auto_pause_calls_desc">Immediately release mic during cellular &amp; VoIP calls</string>
+    <string name="toggle_wake_videos">Wake-phrase only during videos</string>
+    <string name="toggle_wake_videos_desc">Ignore YouTube/media audio unless wake phrase is spoken</string>
+    <string name="toggle_zero_beep">Zero-beep silent mode</string>
+    <string name="toggle_zero_beep_desc">100% silent AudioRecord VAD idle loop with zero system beeps</string>
+    <string name="toggle_confirm_high_risk">Confirm high-risk actions only (Payments, Delete, Uninstall)</string>
+    <string name="toggle_confirm_high_risk_desc">Execute typing, searching, apps, messages &amp; calls immediately</string>
+    <string name="stt_mode_label">Speech-to-Text Engine</string>
+    <string name="stt_mode_whisper">Silent AudioRecord + Whisper STT (via Groq)</string>
+    <string name="stt_mode_muted_sr">Android SpeechRecognizer (Muted)</string>
+
+    <string name="card_providers_title">API Providers (Auto-Failover)</string>
+    <string name="action_add_provider">+ Add Provider</string>
+    <string name="action_reset_cooldowns">Reset Cooldowns</string>
+    <string name="action_test_connection">Test</string>
+    <string name="provider_status_active">Active</string>
+    <string name="provider_status_standby">Standby</string>
+    <string name="provider_status_error">Error</string>
+    <string name="provider_status_disabled">Off</string>
+    <string name="provider_status_no_key">No Key</string>
+    <string name="provider_vision_badge">Vision</string>
+    <string name="provider_move_up">Move provider higher in priority</string>
+    <string name="provider_move_down">Move provider lower in priority</string>
+    <string name="provider_edit">Edit provider</string>
+    <string name="provider_delete">Delete provider</string>
+    <string name="provider_select_model">Select preset model</string>
+    <string name="provider_custom_model_option">Custom Model ID…</string>
+
+    <string name="dialog_add_provider_title">Add AI Provider</string>
+    <string name="dialog_edit_provider_title">Edit AI Provider</string>
+    <string name="field_provider_name">Provider Name</string>
+    <string name="field_base_url">Base URL (OpenAI-compatible)</string>
+    <string name="field_api_key">API Key (Encrypted locally)</string>
+    <string name="field_preset_model">Model Preset</string>
+    <string name="field_model_id">Custom Model ID</string>
+    <string name="field_supports_vision">Supports Vision (Screenshots)</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+
+    <string name="card_simulator_title">Test Command Simulator</string>
+    <string name="field_command_placeholder">Type a command (e.g., "Go back", "Show numbers", "Open Settings")</string>
+    <string name="action_run_test">Run Test</string>
+    <string name="action_confirm_yes">Say "Yes"</string>
+    <string name="action_confirm_cancel">Say "Cancel"</string>
+    <string name="log_expandable_title">Raw Response &amp; Error Log</string>
+    <string name="log_empty_hint">No log entries yet. Run a command or tap Test on any provider to inspect exact HTTP status codes and responses.</string>
+
+    <string name="cd_warning_icon">Warning indicator</string>
+    <string name="cd_toggle_password">Toggle API key visibility</string>
+</resources>

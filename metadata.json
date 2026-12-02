@@ -1,0 +1,6 @@
+{
+  "name": "Voice AI",
+  "description": "Hands-free Android accessibility voice assistant with Google Voice Access style dark pill overlay, offline commands, and auto-failover multi-provider AI routing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
